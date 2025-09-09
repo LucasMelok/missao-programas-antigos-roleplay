@@ -1,0 +1,61 @@
+:root{
+    --cor-fundo: #111; 
+    --cor-principal: #222;
+    --cor-secundaria: #ffcc00; 
+    --cor-destaque: #00ff90;
+    --cor-texto: #f5f5dc;
+    --fonte-retro: 'Courier New', monospace;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: var(--fonte-retro);
+    background-image: radial-gradient(circle, #222 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+.caixa-principal{
+    background-color: var(--cor-principal);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 20px;
+    border: 5px solid var(--cor-secundaria);
+    border-radius: 15px;
+    box-shadow: 0 0 25px var(--cor-secundaria);
+}
+
+h1{
+    color: var(--cor-destaque);
+    text-shadow: 2px 2px var(--cor-secundaria);
+    font-size: 28px;
+}
+
+button {
+    background-color: var(--cor-secundaria);
+    color: #111;
+    border: 2px solid var(--cor-destaque);
+    border-radius: 8px;
+    padding: 12px;
+    margin: 5px;
+    font-family: var(--fonte-retro);
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+button:hover{
+    background-color: var(--cor-destaque);
+    color: #000;
+    transform: scale(1.1);
+}
+
+.caixa-resultado {
+    margin-top: 20px;
+    border-top: 2px dashed var(--cor-secundaria);
+    padding-top: 15px;
+}
